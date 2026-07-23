@@ -1,6 +1,6 @@
 # Hi, I'm Valerio Pinchetti
 
-I'm a **Staff Scientist at Los Alamos National Laboratory (LANL)** specializing in laser-based optical spectroscopy and the investigation of charge, spin, and energy-transfer dynamics in advanced materials.
+I'm a **Staff Scientist at Los Alamos National Laboratory (LANL)** specializing in laser-based optical spectroscopy and the investigation of charge, spin, and energy-transfer dynamics in quantum and nanoscale materials.
 
 My work combines **experimental physics, physical chemistry, optical instrumentation, and quantitative data analysis**. I am currently extending this background into scientific Python, software development, experiment automation, and computational methods for spectroscopy.
 
@@ -26,4 +26,4 @@ My work combines **experimental physics, physical chemistry, optical instrumenta
 
 ## Current development
 
-I am beginning a series of scientific-computing projects focused on spectroscopy, optical measurements, and experimental data analysis. These projects will document my development in Python, software engineering, testing, and reproducible computational workflows.
+I am currently building expertise in scientific software development, experiment automation, and machine-learning methods for optical spectroscopy. My goal is to develop computational tools that improve the efficiency, reproducibility, and quantitative analysis of modern spectroscopy experiments.
