@@ -1,53 +1,29 @@
-# Hi, I'm Valerio Pinchetti 👋
+# Hi, I'm Valerio Pinchetti
 
-I'm a **Staff Scientist at Los Alamos National Laboratory (LANL)**, where I develop advanced optical spectroscopy techniques to investigate charge, spin, and energy-transfer dynamics in semiconductor nanomaterials.
+I'm a **Staff Scientist at Los Alamos National Laboratory (LANL)** specializing in laser-based optical spectroscopy and the investigation of charge, spin, and energy-transfer dynamics in advanced materials.
 
-My research combines **experimental physics, physical chemistry, laser spectroscopy, optical instrumentation, and quantitative data analysis**. Beyond my current research, I am actively expanding my expertise in **scientific software development, experiment automation, and machine learning for experimental science**.
-
----
-
-## Research interests
-
-- Ultrafast optical spectroscopy
-- Magneto-optical spectroscopy
-- Spin dynamics
-- Semiconductor nanomaterials
-- Photophysics
-- Advanced materials characterization
-
----
+My work combines **experimental physics, physical chemistry, optical instrumentation, and quantitative data analysis**. I am currently extending this background into scientific Python, software development, experiment automation, and computational methods for spectroscopy.
 
 ## Technical expertise
 
-- Laser-based spectroscopy
-- Optical instrumentation
-- Cryogenic measurements
-- High magnetic fields
-- Experimental design
-- Scientific data analysis
-- MATLAB
-- Python
+* Ultrafast transient absorption spectroscopy
+* Time-resolved and steady-state photoluminescence
+* Magneto-optical spectroscopy
+* Laser systems and optical alignment
+* Cryogenic optical measurements
+* High-magnetic-field experiments
+* Experimental design and troubleshooting
+* Scientific data analysis
+* MATLAB
 
----
+## Current interests
 
-## Current focus
+* Scientific software for optical spectroscopy
+* Automated data processing and visualization
+* Optical instrumentation and sensing
+* Machine learning for experimental science
+* Reproducible scientific workflows
 
-I'm currently developing open-source scientific software for:
+## Current development
 
-- spectroscopy analysis
-- automated data processing
-- visualization
-- reproducible research workflows
-- machine-learning-assisted experimental analysis
-
-These projects represent my ongoing transition toward modern computational methods for experimental physics.
-
----
-
-## Connect with me
-
-- Google Scholar: *(link)*
-- ORCID: *(link)*
-- LinkedIn: *(link)*
-
-Thanks for visiting!
+I am beginning a series of scientific-computing projects focused on spectroscopy, optical measurements, and experimental data analysis. These projects will document my development in Python, software engineering, testing, and reproducible computational workflows.
